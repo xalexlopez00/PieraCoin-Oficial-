@@ -14,10 +14,27 @@ PieraCoin is an enterprise-grade blockchain implementation with a three-tier sec
 
 See [docs/README.md](docs/README.md) for detailed setup instructions.
 
-## Deployment
+## Uploading to GitHub
 
-This project is designed to run on cloud platforms. For Oracle Cloud deployment, see the deployment guide in docs.
+1. Create a new repository on GitHub (https://github.com/new)
+2. Run these commands:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git branch -M main
+git push -u origin main
+```
+
+## Deployment to Oracle Cloud
+
+Since you have an Oracle Cloud server created:
+
+1. SSH into your OCI instance
+2. Install Git: `sudo yum install git` (or apt for Ubuntu)
+3. Clone the repository: `git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git`
+4. Follow the setup instructions in [docs/README.md](docs/README.md)
+5. For production, consider using Docker: `docker build -t pieracoin .` in the pieracoin/ directory
 
 ## License
 
-[Add license information here]
+MIT License
